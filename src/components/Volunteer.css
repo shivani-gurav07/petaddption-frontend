@@ -1,0 +1,23 @@
+.image{
+    
+    /* height: 500px; */
+
+    /* padding-top: 200px ; */
+}
+.text{
+    text-align: center;
+}
+
+
+
+
+.volunteer-card {
+  border-radius: 10px;
+}
+
+.icon-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+}

@@ -1,0 +1,136 @@
+.step-container {
+  text-align: center;
+  margin: 30px auto;
+  max-width: 800px;
+}
+
+.question {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.required {
+  color: red;
+}
+
+.pet-options {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.pet-card {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 150px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.pet-card input {
+  display: none;
+}
+
+.pet-icon {
+  background-color: #4CAF50;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: white;
+}
+
+.pet-card.selected {
+  border-color: #4CAF50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.5);
+}
+
+.pet-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.note {
+  font-size: 14px;
+  margin-top: 15px;
+  color: #555;
+}
+
+
+.pet-card {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 30px; /* increased from 20px */
+  width: 200px;  /* increased from 150px */
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.pet-icon {
+  background-color: #4CAF50;
+  border-radius: 50%;
+  width: 100px; /* increased from 80px */
+  height: 100px; /* increased from 80px */
+  margin: 0 auto 15px; /* increased bottom space */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px; /* increased from 40px */
+  color: white;
+}
+
+
+/* yrs no button  */
+.yes-no-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+   accent-color: green
+}
+
+
+
+/* pet button  */
+.reason-container {
+  max-width: 600px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.required {
+  color: red;
+}
+
+
+/* pet option reasion  */
+.reason-option {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  
+}
+
+.reason-option input[type="radio"] {
+  margin-right: 12px;
+  accent-color: green; /* green highlight */
+}
+
+.reason-option.selected {
+  border-color: #8bc34a; /* light green */
+  background-color: #f9fff9;
+}
+

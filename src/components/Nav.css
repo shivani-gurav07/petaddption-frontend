@@ -1,0 +1,30 @@
+/* .nav-link {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #198754; Bootstrap green */
+  /* text-decoration: underline;
+}
+
+.navbar-brand-text {
+  font-weight: bold;
+  font-size: 1.25rem;
+} */
+
+
+.nav-link {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #198754; /* Bootstrap green */
+  text-decoration: underline;
+}
+
+.navbar-brand-text {
+  font-weight: bold;
+  font-size: 1.25rem;
+}

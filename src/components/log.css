@@ -1,0 +1,95 @@
+.register-container {
+  display: flex;
+  background: white;
+  width: 900px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 40px auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.register-left {
+  background: #45a049;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.green-frame {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.dog-image {
+  width: 250px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.img-caption {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.register-right {
+  flex: 1;
+  padding: 30px;
+  position: relative;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+}
+
+.input-group.split {
+  display: flex;
+  gap: 10px;
+}
+
+.checkbox {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.register-btn {
+  background: #45a049;
+  border: none;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+
+.login-register-btn {
+  background: none;
+  border: none;
+  color: #45a049;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.login-register-btn:hover {
+  text-decoration: underline;
+}

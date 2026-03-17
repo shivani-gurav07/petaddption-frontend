@@ -1,0 +1,152 @@
+.pet-list-container {
+  padding: 20px;
+  background: rgb(224, 221, 221);
+}
+
+.filter-bar {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.pet-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pet-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 220px;
+  overflow: hidden;
+  background: white;
+  position: relative;
+}
+
+.pinned {
+  background-color: #4caf50;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  border-radius: 4px;
+}
+
+.pet-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.breed {
+  color: green;
+  font-weight: bold;
+}
+
+.location {
+  font-size: 14px;
+  color: gray;
+}
+
+
+
+/* like button  */
+.pet-card {
+  position: relative;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.pet-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.location-like {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.like-icon {
+  color: gray;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.like-icon:hover {
+  color: red;
+}
+
+.buy-btn {
+  margin-top: auto;
+  background: #28a745;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.buy-btn:hover {
+  background: #218838;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* buy now option  */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 300px;
+  text-align: center;
+}
+
+.view-profile-btn {
+  background-color: #008cff;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.buy-btn {
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

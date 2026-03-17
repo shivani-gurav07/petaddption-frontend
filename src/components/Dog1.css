@@ -1,0 +1,61 @@
+.pet-detail-container {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.pet-info {
+  flex: 3;
+}
+
+.breed-age {
+  color: gray;
+  font-size: 16px;
+}
+
+.breed-age .age {
+  color: green;
+  font-weight: bold;
+}
+
+.divider {
+  margin: 0 8px;
+}
+
+.pet-sidebar {
+  flex: 1;
+  position: sticky;
+  top: 20px; /* stays fixed while scrolling */
+  align-self: flex-start;
+}
+
+.sidebar-box {
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.donation {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.apply-btn {
+  width: 100%;
+  background: #65b32e;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background: #4a921e;
+}

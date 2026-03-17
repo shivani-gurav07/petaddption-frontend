@@ -1,0 +1,265 @@
+/* .option-card {
+  background-color: #e8ede4;    
+  border: 3px solid #2e7d32;     
+  border-radius: 15px;          
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+} */
+
+/* Image styling */
+/* .option-card img {
+  max-width: 100%;
+} */
+
+/* Text styling */
+/* .option-card h5 {
+  font-weight: bold;
+  color: #333;
+} */
+
+/* Hover effect for interactivity */
+/* .option-card:hover { */
+  /* border-color: #1b5e20; darker green on hover */
+  /* box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15); */
+/* } */
+
+
+
+
+
+
+
+
+
+
+/* 
+
+
+
+
+.option-card {
+  background-color: #e8ede4;
+  border: 2px solid #4caf50;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.option-card:hover {
+  border-color: #2e7d32;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+} */
+
+
+
+
+
+
+
+
+.register-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.register-options {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.register-card {
+  background-color: #e6ece4;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.register-card:hover {
+  transform: translateY(-5px);
+}
+
+.register-img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.register-card h2 {
+  font-size: 18px;
+  color: #333;
+}
+
+
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-container {
+  display: flex;
+  background: white;
+  width: 900px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.popup-left {
+  background: #64b431;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.green-frame {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.dog-image {
+  width: 250px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.img-caption {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.popup-right {
+  flex: 1;
+  padding: 30px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+}
+
+.input-group.split {
+  display: flex;
+  gap: 10px;
+}
+
+.checkbox {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.register-btn {
+  background: #64b431;
+  border: none;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+
+
+
+
+/* soncond card css */
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: white;
+  max-width: 700px;
+  width: 90%;
+  padding: 25px;
+  border-radius: 8px;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.popup-box h2 {
+  margin-top: 0;
+}
+
+.popup-box ol {
+  padding-left: 20px;
+}
+
+.popup-box a {
+  color: green;
+  text-decoration: underline;
+}
+
+.continue-btn {
+  background: #4CAF50;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.continue-btn:hover {
+  background: #45a049;
+}

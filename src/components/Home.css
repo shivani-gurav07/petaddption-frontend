@@ -1,0 +1,44 @@
+.cards-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.adoption-card {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.green-card {
+  background-color: #63b42e;
+}
+
+.dark-green-card {
+  background-color: #104c3c;
+}
+
+.card-icon {
+  width: 80px;
+  height: 80px;
+  margin-right: 1.5rem;
+  background-color: white;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.card-content h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.card-content p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
